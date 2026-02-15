@@ -1,0 +1,23 @@
+{
+  "agents": [
+    {
+      "agent_id": "69916c349f359fed2b606ef7",
+      "name": "NCF Advisor Agent",
+      "type": "knowledge_base",
+      "provider": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.3,
+      "top_p": 1,
+      "has_knowledge_base": true,
+      "rag_id": "69916c23869797813b0922ff",
+      "rag_name": "ncfrag0fti",
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  ],
+  "rag_ids": {
+    "ncfrag": "69916c23869797813b0922ff"
+  },
+  "schedules": {}
+}

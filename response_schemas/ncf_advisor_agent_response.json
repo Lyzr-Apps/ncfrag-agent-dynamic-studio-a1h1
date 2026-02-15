@@ -1,0 +1,32 @@
+{
+  "agent_name": "NCF Advisor Agent",
+  "agent_id": "69916c349f359fed2b606ef7",
+  "description": "Answers educator queries about National Curriculum Framework by searching the ncfrag knowledge base. Provides guidance on curriculum standards, learning outcomes, and pedagogical approaches with source citations.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "key_points": [
+      "string"
+    ],
+    "sources": [
+      "string"
+    ],
+    "suggested_followups": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "answer": "The main comprehensive answer to the educator's query",
+    "key_points": [
+      "sample string"
+    ],
+    "sources": [
+      "sample string"
+    ],
+    "suggested_followups": [
+      "sample string"
+    ]
+  }
+}
